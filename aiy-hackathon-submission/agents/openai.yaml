@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIY 黑客松提交检查"
+  short_description: "审计并完成 AIY 最终 GitHub 发布与登记"
+  default_prompt: "使用 $aiy-hackathon-submission，先只读审计当前项目的官方 GitHub 提交要求、安全风险和缺失信息，再经我确认后完成发布。"
